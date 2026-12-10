@@ -1,0 +1,326 @@
+import { Program } from "@/types";
+
+export const PROGRAM_CATEGORIES = [
+  "Muscle Building",
+  "Strength Training",
+  "Fat Loss",
+  "Beginner Training",
+  "Advanced Training",
+  "Home Workout",
+] as const;
+
+export const programs: Program[] = [
+  {
+    id: "hypertrophy-fundamentals",
+    name: "Hypertrophy Fundamentals",
+    category: "Muscle Building",
+    shortDescription: "12-week science-backed upper/lower split engineered for maximum lean muscle growth.",
+    description:
+      "Built on progressive overload, optimal weekly volume landmarks, and mechanical tension principles. Hypertrophy Fundamentals gives you a structured 4-day Upper/Lower split with exact RPE targets, tempo prescriptions, and exercise substitutions.",
+    level: "Intermediate",
+    duration: "12 Weeks",
+    price: 49.99,
+    rating: 4.9,
+    reviewsCount: 312,
+    popularity: 98,
+    image: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "12-week periodized training PDF & spreadsheet",
+      "Video exercise library with form cues",
+      "Automated progressive overload tracker",
+      "Warm-up & mobility protocols",
+      "Lifetime updates & community access",
+    ],
+    benefits: [
+      "Balanced upper & lower body hypertrophy",
+      "Clear RPE & RIR autoregulation",
+      "Joint-friendly exercise selection",
+      "60-minute average session length",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Upper A",
+        focus: "Chest, Back & Shoulders",
+        exercises: [
+          "Incline Dumbbell Press — 4x8-10 @ RPE 8",
+          "Weighted Pull-Ups — 4x6-10 @ RPE 8",
+          "Seated Cable Row — 3x10-12 @ RPE 8.5",
+          "Lateral Raises — 4x12-15 @ RPE 9",
+          "Overhead Tricep Extension — 3x12-15",
+        ],
+      },
+      {
+        day: "Day 2 — Lower A",
+        focus: "Quads, Hamstrings & Calves",
+        exercises: [
+          "Barbell Back Squat — 4x6-8 @ RPE 8",
+          "Romanian Deadlift — 3x8-10 @ RPE 8",
+          "Leg Press — 3x10-12 @ RPE 8.5",
+          "Seated Leg Curl — 3x12-15 @ RPE 9",
+          "Standing Calf Raise — 4x12-15",
+        ],
+      },
+      {
+        day: "Day 4 — Upper B",
+        focus: "Arms, Delts & Upper Back",
+        exercises: [
+          "Flat Barbell Bench Press — 4x6-8 @ RPE 8",
+          "Chest-Supported T-Bar Row — 4x8-10 @ RPE 8.5",
+          "Machine Shoulder Press — 3x10-12 @ RPE 8.5",
+          "Incline Dumbbell Curl — 3x10-12",
+          "Cable Pushdown — 3x12-15",
+        ],
+      },
+      {
+        day: "Day 5 — Lower B",
+        focus: "Posterior Chain & Quads",
+        exercises: [
+          "Hack Squat — 4x8-10 @ RPE 8.5",
+          "Lying Leg Curl — 4x10-12 @ RPE 9",
+          "Walking Lunges — 3x12/leg @ RPE 8",
+          "Leg Extension — 3x12-15 @ RPE 9",
+          "Hanging Leg Raises — 3x12-15",
+        ],
+      },
+    ],
+    reviews: [
+      {
+        id: "r1",
+        author: "Marcus T.",
+        rating: 5,
+        date: "2026-08-14",
+        comment: "Added 15 lbs to my bench and noticeable thickness to my upper back in 12 weeks.",
+        verified: true,
+      },
+      {
+        id: "r2",
+        author: "Elena R.",
+        rating: 5,
+        date: "2026-09-02",
+        comment: "The spreadsheet tracker makes progressive overload effortless. Best program I've run.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "powerbuilding-elite",
+    name: "Powerbuilding Elite 5x",
+    category: "Strength Training",
+    shortDescription: "10-week hybrid strength & hypertrophy protocol to maximize your Squat, Bench, and Deadlift.",
+    description:
+      "Designed for lifters who want big numbers on the barbell without sacrificing physique aesthetics. Combines heavy primary compound waves with targeted hypertrophy accessory blocks.",
+    level: "Intermediate",
+    duration: "10 Weeks",
+    price: 54.99,
+    rating: 4.8,
+    reviewsCount: 245,
+    popularity: 95,
+    image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "10-week 5-day Powerbuilding split",
+      "1RM percentage & RPE calculator",
+      "Peaking week & deload blueprint",
+      "Form breakdown guide for SBD",
+    ],
+    benefits: [
+      "Increase Squat, Bench & Deadlift totals",
+      "Maintain athletic conditioning & muscle fullness",
+      "Structured deloads to prevent burnout",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Squat & Quads",
+        focus: "Primary Squat Strength",
+        exercises: [
+          "Competition Back Squat — 4x4 @ 82.5%",
+          "Paused Squat — 3x5 @ RPE 7.5",
+          "Bulgarian Split Squat — 3x10/leg",
+          "Leg Extension — 3x15",
+        ],
+      },
+      {
+        day: "Day 2 — Bench & Upper Push",
+        focus: "Primary Bench Strength",
+        exercises: [
+          "Competition Bench Press — 5x4 @ 80%",
+          "Close-Grip Bench — 3x8 @ RPE 8",
+          "Dumbbell Lateral Raise — 4x15",
+          "Cable Tricep Pushdown — 3x12",
+        ],
+      },
+    ],
+    reviews: [
+      {
+        id: "r3",
+        author: "Devon K.",
+        rating: 5,
+        date: "2026-07-21",
+        comment: "Hit a 405 lb squat and 275 lb bench at the end of week 10. Super well structured.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "metabolic-shred-8",
+    name: "Metabolic Shred 8-Week",
+    category: "Fat Loss",
+    shortDescription: "Preserve lean muscle while dropping body fat with high-efficiency resistance & conditioning.",
+    description:
+      "A smart fat-loss training system that prioritizes muscle retention through heavy compound lifts paired with strategic metabolic finishers and step-count targets.",
+    level: "All Levels",
+    duration: "8 Weeks",
+    price: 39.99,
+    rating: 4.7,
+    reviewsCount: 189,
+    popularity: 91,
+    image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "8-week 4-day resistance + conditioning plan",
+      "Macro & calorie deficit calculator",
+      "HIIT & LISS cardio progression",
+      "Travel-friendly workout swaps",
+    ],
+    benefits: [
+      "Retain strength during a caloric deficit",
+      "Sustainable cardio progression",
+      "45-55 minute sessions",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Full Body Strength",
+        focus: "Compound Retention",
+        exercises: [
+          "Trap Bar Deadlift — 3x6 @ RPE 8",
+          "Incline Dumbbell Press — 3x8-10",
+          "Lat Pulldown — 3x10-12",
+          "15-min Assault Bike Intervals",
+        ],
+      },
+    ],
+    reviews: [
+      {
+        id: "r4",
+        author: "Priya S.",
+        rating: 5,
+        date: "2026-09-10",
+        comment: "Lost 11 lbs over 8 weeks while keeping my squat strength intact.",
+        verified: true,
+      },
+    ],
+  },
+  {
+    id: "foundation-strength-101",
+    name: "Foundation Strength 101",
+    category: "Beginner Training",
+    shortDescription: "Master fundamental movement patterns and build your first 10 lbs of lean muscle.",
+    description:
+      "The ideal starting point for new lifters. Learn proper barbell and dumbbell mechanics with a 3-day full-body routine that builds confidence and steady strength.",
+    level: "Beginner",
+    duration: "8 Weeks",
+    price: 29.99,
+    rating: 4.9,
+    reviewsCount: 410,
+    popularity: 96,
+    image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "8-week 3-day Full Body program",
+      "Step-by-step form video library",
+      "Beginner gym etiquette & equipment guide",
+      "Printable workout log",
+    ],
+    benefits: [
+      "Master squat, hinge, push, and pull patterns",
+      "Only 3 days per week required",
+      "Zero guesswork in the gym",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Full Body A",
+        focus: "Foundational Patterns",
+        exercises: [
+          "Goblet Squat — 3x10",
+          "Dumbbell Bench Press — 3x10",
+          "Seated Cable Row — 3x10",
+          "Plank — 3x45s",
+        ],
+      },
+    ],
+    reviews: [],
+  },
+  {
+    id: "ppl-pro-specialization",
+    name: "PPL Pro Specialization",
+    category: "Advanced Training",
+    shortDescription: "High-volume 6-day Push/Pull/Legs split for experienced lifters targeting lagging body parts.",
+    description:
+      "Built for intermediate-to-advanced athletes ready for 6 days of structured intensity. Includes specialization blocks for arms, delts, or posterior chain.",
+    level: "Advanced",
+    duration: "12 Weeks",
+    price: 59.99,
+    rating: 4.9,
+    reviewsCount: 164,
+    popularity: 89,
+    image: "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "12-week 6-day PPL split",
+      "Specialization modules (Arms / Delts / Legs)",
+      "Recovery & sleep optimization checklist",
+    ],
+    benefits: [
+      "Break through stubborn hypertrophy plateaus",
+      "High-frequency stimulation per muscle group",
+      "Detailed fatigue management",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Push",
+        focus: "Chest, Anterior/Lateral Delts, Triceps",
+        exercises: [
+          "Incline Barbell Press — 4x6-8",
+          "Cable Flye — 3x12-15",
+          "Machine Lateral Raise — 4x15",
+          "Skullcrushers — 3x10-12",
+        ],
+      },
+    ],
+    reviews: [],
+  },
+  {
+    id: "home-dumbbell-sculpt",
+    name: "Home Dumbbell Sculpt",
+    category: "Home Workout",
+    shortDescription: "Complete 4-day muscle & conditioning program using only adjustable dumbbells and a bench.",
+    description:
+      "No commercial gym? No problem. Home Dumbbell Sculpt delivers serious hypertrophy and strength using minimal equipment in under 45 minutes.",
+    level: "All Levels",
+    duration: "8 Weeks",
+    price: 34.99,
+    rating: 4.8,
+    reviewsCount: 228,
+    popularity: 92,
+    image: "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1200&q=80",
+    included: [
+      "8-week dumbbell-only program",
+      "Bodyweight progression alternatives",
+      "Time-saving superset options",
+    ],
+    benefits: [
+      "Train anywhere with minimal gear",
+      "Full-body balanced development",
+      "Great for busy schedules",
+    ],
+    schedule: [
+      {
+        day: "Day 1 — Upper Body",
+        focus: "Push & Pull Supersets",
+        exercises: [
+          "Dumbbell Floor Press — 4x10",
+          "Single-Arm Dumbbell Row — 4x10/side",
+          "Dumbbell Arnold Press — 3x12",
+          "Hammer Curls — 3x12",
+        ],
+      },
+    ],
+    reviews: [],
+  },
+];
