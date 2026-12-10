@@ -1,10 +1,14 @@
+
 import Link from "next/link";
-import { PROGRAMS } from "@/data/programs";
+import { programs } from "@/data/programs";
 import ProgramCard from "@/components/programs/ProgramCard";
 import { ArrowRightIcon } from "@/components/common/Icons";
 
 export default function FeaturedPrograms() {
-  const featured = PROGRAMS.filter((p) => p.featured).slice(0, 6);
+  const featured = programs
+    .slice()
+    .sort((a, b) => b.popularity - a.popularity)
+    .slice(0, 6);
 
   return (
     <section className="border-b border-[#303030] bg-[#0B0B0B] py-20">
@@ -14,6 +18,7 @@ export default function FeaturedPrograms() {
             <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#F47B20]">
               Structured Training Splits
             </p>
+
             <h2 className="mt-2 text-3xl font-extrabold uppercase tracking-tight text-white sm:text-4xl">
               Science-Based Training Programs
             </h2>
