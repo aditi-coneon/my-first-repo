@@ -10,14 +10,14 @@ export default function NutritionPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
       {/* Header */}
-      <div className="border-b border-[#353535] pb-8">
-        <p className="text-xs font-bold tracking-widest text-[#D9FF00] uppercase">
+      <div className="border-b border-[#D5D5D0] pb-8">
+        <p className="text-[11px] font-bold tracking-[0.2em] text-[#777777] uppercase">
           Evidence-Based Fueling
         </p>
-        <h1 className="mt-2 text-3xl font-black tracking-tight text-white uppercase sm:text-5xl">
+        <h1 className="font-display mt-2 text-3xl font-extrabold tracking-tight text-[#111111] uppercase sm:text-5xl">
           Nutrition &amp; Diet Hub
         </h1>
-        <p className="mt-3 max-w-2xl text-sm text-[#BDBDBD] sm:text-base">
+        <p className="mt-3 max-w-2xl text-sm text-[#525252] sm:text-base">
           Practical macronutrient targets, high-protein meal ideas, and sustainable meal planning for muscle growth and fat loss.
         </p>
       </div>
@@ -41,19 +41,19 @@ export default function NutritionPage() {
             desc: "Prioritize whole fruits, vegetables, and adequate electrolytes to keep training performance sharp.",
           },
         ].map((item) => (
-          <div key={item.title} className="rounded-xl border border-[#353535] bg-[#242424] p-6">
-            <span className="text-xs font-black tracking-wider text-[#D9FF00] uppercase">
+          <div key={item.title} className="rounded-xl border border-[#D5D5D0] bg-white p-6">
+            <span className="text-xs font-bold tracking-wider text-[#777777] uppercase">
               {item.target}
             </span>
-            <h2 className="mt-2 text-xl font-extrabold text-white uppercase">{item.title}</h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#BDBDBD]">{item.desc}</p>
+            <h2 className="font-display mt-2 text-2xl font-extrabold text-[#111111] uppercase">{item.title}</h2>
+            <p className="mt-2 text-sm leading-relaxed text-[#525252]">{item.desc}</p>
           </div>
         ))}
       </section>
 
       {/* Healthy Meal Ideas */}
       <section className="mt-16">
-        <h2 className="text-2xl font-black text-white uppercase">High-Protein Meal Ideas</h2>
+        <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase sm:text-3xl">High-Protein Meal Ideas</h2>
         <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
           {[
             {
@@ -74,9 +74,9 @@ export default function NutritionPage() {
           ].map((meal) => (
             <div
               key={meal.title}
-              className="overflow-hidden rounded-xl border border-[#353535] bg-[#1C1C1C]"
+              className="overflow-hidden rounded-xl border border-[#D5D5D0] bg-white"
             >
-              <div className="aspect-[16/10] overflow-hidden">
+              <div className="aspect-[16/10] overflow-hidden bg-[#161616]">
                 <img
                   src={meal.img}
                   alt={meal.title}
@@ -85,8 +85,8 @@ export default function NutritionPage() {
                 />
               </div>
               <div className="p-5">
-                <h3 className="text-base font-extrabold text-white uppercase">{meal.title}</h3>
-                <p className="mt-1 text-xs font-bold text-[#D9FF00]">{meal.macros}</p>
+                <h3 className="text-base font-extrabold text-[#111111] uppercase">{meal.title}</h3>
+                <p className="mt-1 text-xs font-bold text-[#777777]">{meal.macros}</p>
               </div>
             </div>
           ))}
@@ -94,8 +94,8 @@ export default function NutritionPage() {
       </section>
 
       {/* Nutrition Articles */}
-      <section id="articles" className="mt-16 rounded-2xl border border-[#353535] bg-[#1C1C1C] p-8">
-        <h2 className="text-2xl font-black text-white uppercase">Featured Nutrition Articles</h2>
+      <section id="articles" className="mt-16 rounded-2xl border border-[#D5D5D0] bg-white p-8">
+        <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase sm:text-3xl">Featured Nutrition Articles</h2>
         <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
           {[
             {
@@ -115,9 +115,9 @@ export default function NutritionPage() {
               summary: "Batch-cook 5 days of high-protein lunches in under 45 minutes.",
             },
           ].map((art) => (
-            <div key={art.title} className="rounded-xl border border-[#353535] bg-[#242424] p-5">
-              <h3 className="text-base font-extrabold text-white">{art.title}</h3>
-              <p className="mt-1.5 text-sm text-[#BDBDBD]">{art.summary}</p>
+            <div key={art.title} className="rounded-xl border border-[#D5D5D0] bg-[#E8E8E4]/50 p-5">
+              <h3 className="text-base font-extrabold text-[#111111]">{art.title}</h3>
+              <p className="mt-1.5 text-sm text-[#525252]">{art.summary}</p>
             </div>
           ))}
         </div>
@@ -125,7 +125,7 @@ export default function NutritionPage() {
 
       {/* Related Products */}
       <section className="mt-16">
-        <h2 className="text-2xl font-black text-white uppercase">Related Supplements</h2>
+        <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase sm:text-3xl">Related Supplements</h2>
         <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {nutritionProducts.map((p) => (
             <ProductCard key={p.id} product={p} />

@@ -36,14 +36,14 @@ function ProgramsContent() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
       {/* Header */}
-      <div className="border-b border-[#353535] pb-8">
-        <p className="text-xs font-bold tracking-widest text-[#D9FF00] uppercase">
+      <div className="border-b border-[#D5D5D0] pb-8">
+        <p className="text-[11px] font-bold tracking-[0.2em] text-[#777777] uppercase">
           Science-Backed Training
         </p>
-        <h1 className="mt-2 text-3xl font-black tracking-tight text-white uppercase sm:text-5xl">
+        <h1 className="font-display mt-2 text-3xl font-extrabold tracking-tight text-[#111111] uppercase sm:text-5xl">
           Training Programs
         </h1>
-        <p className="mt-3 max-w-2xl text-sm text-[#BDBDBD] sm:text-base">
+        <p className="mt-3 max-w-2xl text-sm text-[#525252] sm:text-base">
           Structured, periodized programs designed for hypertrophy, strength, fat loss, and home training.
         </p>
       </div>
@@ -58,8 +58,8 @@ function ProgramsContent() {
               onClick={() => setSelectedCategory(cat)}
               className={`rounded-lg px-3.5 py-2 text-xs font-bold tracking-wider uppercase transition ${
                 selectedCategory === cat
-                  ? "bg-[#D9FF00] text-[#111111]"
-                  : "border border-[#353535] bg-[#1C1C1C] text-[#BDBDBD] hover:border-[#D9FF00] hover:text-white"
+                  ? "bg-[#080808] text-white"
+                  : "border border-[#D5D5D0] bg-white text-[#525252] hover:border-[#111111] hover:text-[#111111]"
               }`}
             >
               {cat}
@@ -73,13 +73,13 @@ function ProgramsContent() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search programs..."
-            className="rounded-lg border border-[#353535] bg-[#1C1C1C] px-4 py-2 text-sm text-white placeholder-[#BDBDBD] focus:border-[#D9FF00] focus:outline-none"
+            className="rounded-lg border border-[#D5D5D0] bg-white px-4 py-2 text-sm text-[#111111] placeholder-[#777777] focus:border-[#111111] focus:outline-none"
           />
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as "popular" | "price-asc" | "price-desc")}
             aria-label="Sort programs"
-            className="rounded-lg border border-[#353535] bg-[#1C1C1C] px-4 py-2 text-sm text-white focus:border-[#D9FF00] focus:outline-none"
+            className="rounded-lg border border-[#D5D5D0] bg-white px-4 py-2 text-sm text-[#111111] focus:border-[#111111] focus:outline-none"
           >
             <option value="popular">Sort: Most Popular</option>
             <option value="price-asc">Price: Low to High</option>
@@ -90,15 +90,15 @@ function ProgramsContent() {
 
       {/* Grid */}
       {filtered.length === 0 ? (
-        <div className="mt-16 rounded-xl border border-[#353535] bg-[#1C1C1C] p-12 text-center">
-          <p className="text-lg font-bold text-white">No programs matched your filters.</p>
+        <div className="mt-16 rounded-xl border border-[#D5D5D0] bg-white p-12 text-center">
+          <p className="text-lg font-bold text-[#111111]">No programs matched your filters.</p>
           <button
             type="button"
             onClick={() => {
               setSelectedCategory("All");
               setSearchQuery("");
             }}
-            className="mt-4 rounded-lg bg-[#D9FF00] px-5 py-2.5 text-xs font-black tracking-wider text-[#111111] uppercase"
+            className="mt-4 rounded-lg bg-[#080808] px-5 py-2.5 text-xs font-black tracking-wider text-white uppercase transition hover:bg-[#333333]"
           >
             Reset Filters
           </button>
@@ -116,7 +116,7 @@ function ProgramsContent() {
 
 export default function ProgramsPage() {
   return (
-    <Suspense fallback={<div className="p-12 text-center text-[#BDBDBD]">Loading programs...</div>}>
+    <Suspense fallback={<div className="p-12 text-center text-[#777777]">Loading programs...</div>}>
       <ProgramsContent />
     </Suspense>
   );

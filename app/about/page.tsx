@@ -3,17 +3,17 @@ import Link from "next/link";
 
 export default function AboutPage() {
   return (
-    <div className="bg-[#111111] text-white">
+    <div className="bg-[#E8E8E4] text-[#111111]">
       {/* Hero */}
-      <section className="border-b border-[#353535] bg-[#1C1C1C] py-20">
+      <section className="border-b border-[#333333] bg-[#080808] py-20 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold tracking-widest text-[#D9FF00] uppercase">
+          <p className="text-[11px] font-bold tracking-[0.2em] text-white/70 uppercase">
             Our Story
           </p>
-          <h1 className="mt-2 max-w-3xl text-4xl font-black tracking-tight text-white uppercase sm:text-5xl">
-            Built On Science. Driven By <span className="text-[#D9FF00]">Strength.</span>
+          <h1 className="font-display mt-3 max-w-3xl text-4xl font-extrabold tracking-tight text-white uppercase sm:text-5xl lg:text-6xl">
+            Built On Science. Driven By <span className="text-[#858779]">Strength.</span>
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#BDBDBD]">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80">
             MyFitness was founded to bridge the gap between exercise physiology research and everyday gym execution. No gimmicks, no proprietary blends—just proven training systems and reliable gear.
           </p>
         </div>
@@ -22,23 +22,23 @@ export default function AboutPage() {
       {/* Mission & Vision */}
       <section id="mission" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div className="rounded-xl border border-[#353535] bg-[#242424] p-8">
-            <h2 className="text-xl font-black text-[#D9FF00] uppercase">Our Mission</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#BDBDBD]">
+          <div className="rounded-xl border border-[#D5D5D0] bg-white p-8">
+            <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase">Our Mission</h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#525252]">
               To empower lifters of every experience level with structured, evidence-based training programs and transparent nutrition products that deliver measurable, sustainable progress.
             </p>
           </div>
-          <div className="rounded-xl border border-[#353535] bg-[#242424] p-8">
-            <h2 className="text-xl font-black text-[#D9FF00] uppercase">Our Vision</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#BDBDBD]">
+          <div className="rounded-xl border border-[#D5D5D0] bg-white p-8">
+            <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase">Our Vision</h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#525252]">
               A fitness culture where education replaces misinformation, and every athlete has the tools to build a stronger, healthier body for life.
             </p>
           </div>
         </div>
 
         {/* Philosophy */}
-        <div className="mt-12 rounded-2xl border border-[#353535] bg-[#1C1C1C] p-8 sm:p-10">
-          <h2 className="text-2xl font-black text-white uppercase">
+        <div className="mt-12 rounded-2xl border border-[#D5D5D0] bg-white p-8 sm:p-10">
+          <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase sm:text-3xl">
             The MyFitness Philosophy
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
@@ -57,8 +57,8 @@ export default function AboutPage() {
               },
             ].map((p) => (
               <div key={p.title}>
-                <h3 className="text-base font-extrabold text-white uppercase">{p.title}</h3>
-                <p className="mt-2 text-sm text-[#BDBDBD]">{p.desc}</p>
+                <h3 className="text-base font-extrabold text-[#111111] uppercase">{p.title}</h3>
+                <p className="mt-2 text-sm text-[#525252]">{p.desc}</p>
               </div>
             ))}
           </div>
@@ -66,7 +66,7 @@ export default function AboutPage() {
 
         {/* Team */}
         <div className="mt-16">
-          <h2 className="text-2xl font-black text-white uppercase">Leadership &amp; Coaching Team</h2>
+          <h2 className="font-display text-2xl font-extrabold text-[#111111] uppercase sm:text-3xl">Leadership &amp; Coaching Team</h2>
           <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3">
             {[
               {
@@ -87,9 +87,9 @@ export default function AboutPage() {
             ].map((member) => (
               <div
                 key={member.name}
-                className="overflow-hidden rounded-xl border border-[#353535] bg-[#242424]"
+                className="overflow-hidden rounded-xl border border-[#D5D5D0] bg-white"
               >
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="aspect-[4/3] overflow-hidden bg-[#161616]">
                   <img
                     src={member.img}
                     alt={member.name}
@@ -98,8 +98,8 @@ export default function AboutPage() {
                   />
                 </div>
                 <div className="p-5">
-                  <h3 className="text-lg font-extrabold text-white uppercase">{member.name}</h3>
-                  <p className="text-xs font-semibold text-[#D9FF00] uppercase">{member.role}</p>
+                  <h3 className="text-lg font-extrabold text-[#111111] uppercase">{member.name}</h3>
+                  <p className="text-xs font-semibold text-[#777777] uppercase">{member.role}</p>
                 </div>
               </div>
             ))}
@@ -107,20 +107,20 @@ export default function AboutPage() {
         </div>
 
         {/* CTA */}
-        <div className="mt-16 rounded-2xl border border-[#D9FF00]/30 bg-[#1C1C1C] p-10 text-center">
-          <h2 className="text-2xl font-black text-white uppercase sm:text-3xl">
+        <div className="mt-16 rounded-2xl bg-[#080808] p-10 text-center text-white">
+          <h2 className="font-display text-2xl font-extrabold text-white uppercase sm:text-3xl">
             Ready To Start Your Next Block?
           </h2>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link
               href="/programs"
-              className="rounded-lg bg-[#D9FF00] px-7 py-3.5 text-xs font-black tracking-wider text-[#111111] uppercase hover:bg-[#C4E800]"
+              className="rounded-full bg-white px-7 py-3.5 text-xs font-bold tracking-wider text-[#080808] uppercase transition hover:bg-[#E8E8E4]"
             >
               Explore Programs
             </Link>
             <Link
               href="/shop"
-              className="rounded-lg border border-[#353535] bg-[#242424] px-7 py-3.5 text-xs font-black tracking-wider text-white uppercase hover:border-[#D9FF00]"
+              className="rounded-full border border-white/40 px-7 py-3.5 text-xs font-bold tracking-wider text-white uppercase transition hover:border-white hover:bg-white/10"
             >
               Visit Shop
             </Link>

@@ -51,7 +51,7 @@ export default function ProductCard({ product, onQuickView }: ProductCardProps) 
           <button
             type="button"
             onClick={() => onQuickView(product)}
-            className="absolute right-3 bottom-3 rounded-lg border border-[#353535] bg-[#111111]/90 px-3 py-1.5 text-xs font-bold tracking-wider text-white uppercase opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 hover:border-[#D9FF00] hover:text-[#D9FF00]"
+            className="absolute right-3 bottom-3 rounded-lg border border-white/30 bg-[#080808]/90 px-3 py-1.5 text-xs font-bold tracking-wider text-white uppercase opacity-0 backdrop-blur-sm transition-all group-hover:opacity-100 hover:border-white hover:bg-white hover:text-[#111111]"
           >
             Quick View
           </button>
